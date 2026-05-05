@@ -1,0 +1,3 @@
+steps:
+- name: 'ubuntu'
+  args: ['echo', 'Hello from Google Cloud Build!']

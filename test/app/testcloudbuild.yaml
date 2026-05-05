@@ -1,3 +1,6 @@
 steps:
 - name: 'ubuntu'
   args: ['echo', 'Hello from Google Cloud Build!']
+
+options:
+  logging: CLOUD_LOGGING_ONLY
